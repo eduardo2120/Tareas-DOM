@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+ <h1 id="titulo">Hola, clase de DOM</h1>
+  <button id="boton">Cambia Color</button>
+  <ul id="lista"></ul>
+
+  <script>
+  const titulo = document.getElementById('titulo');
+  titulo.textContent = 'Hola, clase de DOM';
+
+  const boton = document.getElementById('boton');
+  boton.addEventListener('click', () => {
+    document.body.style.backgroundColor = '#2c3e50';
+    titulo.textContent = 'Has cambiado el DOM';
+  });
+
+
+  const parrafo = document.getElementById('parrafo');
+  parrafo.style.color = 'red';
+  parrafo.style.fontSize = '24px';
+
+  </script>
+</body>
+</html>
+
+
+
